@@ -1,0 +1,53 @@
+# Local portable SDK toolchain
+/.toolchain/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.iml
+
+# Credentials & local environment overrides
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+*.jks
+key.properties
+
+# Build outputs & scratch papers
+/dist/
+*.apk
+*.aab
+*.log
+
+# Flutter/Dart/Pub related
+*.class
+*.pyc
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+*.ipr
+*.iws
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+app.*.symbols
+app.*.map.json
+/android/app/debug
+/android/app/profile
+/android/app/release
+.widget_preview/

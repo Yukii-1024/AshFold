@@ -115,24 +115,23 @@ ashfold/
 ├── RULES.md
 ├── README.md
 ├── LICENSE
-├── client/
-│   ├── lib/
-│   │   ├── main.dart
-│   │   ├── app/
-│   │   ├── common/
-│   │   ├── storage/
-│   │   └── features/
-│   │       ├── library/
-│   │       ├── reader/
-│   │       ├── annotation/
-│   │       ├── translation/
-│   │       ├── planner/
-│   │       ├── statistics/
-│   │       ├── settings/
-│   │       └── sync/
-│   ├── android/
-│   ├── linux/
-│   └── test/
+├── lib/
+│   ├── main.dart
+│   ├── app/
+│   ├── common/
+│   ├── storage/
+│   └── features/
+│       ├── library/
+│       ├── reader/
+│       ├── annotation/
+│       ├── translation/
+│       ├── planner/
+│       ├── statistics/
+│       ├── settings/
+│       └── sync/
+├── android/
+├── linux/
+├── test/
 ├── server/
 │   ├── cmd/
 │   ├── internal/
